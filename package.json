@@ -18,7 +18,7 @@
     "@astrojs/tailwind": "^6.0.2",
     "@modelcontextprotocol/sdk": "^1.26.0",
     "@notionhq/client": "^4.0.2",
-    "astro": "^5.18.2",
+    "astro": "^7.2.8",
     "dotenv": "^17.2.1",
     "fuse.js": "^7.1.0",
     "gray-matter": "^4.0.3",
